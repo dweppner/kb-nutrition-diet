@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Nutrition & Diet",
+  "files": [
+    {
+      "path": "adults/anti-inflammatory-diet/sources/2026-04-14-anti-inflammatory-eating.md",
+      "sha256": "fd42bf2244b01708f2daf97a5d3e57ac6f1eed69b21c4ad2d68d72c05df332af"
+    },
+    {
+      "path": "adults/anti-inflammatory-diet/sources/2026-04-14-omega3-fatty-acids.md",
+      "sha256": "4c9bddeb76a8e7affcda46ba090724e5e9ce7a38d5e1f7464c1972254923aa3f"
+    },
+    {
+      "path": "adults/anti-inflammatory-diet/sources/2026-04-14-polyphenols-antioxidants.md",
+      "sha256": "7160c577ca3dcd1ac5a4e8636fe81be80b993756391da12f94887658eceeba6d"
+    },
+    {
+      "path": "adults/dietary-patterns/sources/2026-04-14-dash-diet.md",
+      "sha256": "f9703214543cb14e2592ebc577666758031d31a1acee4e22b6cce7b32f8eb3f4"
+    },
+    {
+      "path": "adults/dietary-patterns/sources/2026-04-14-high-protein-diets.md",
+      "sha256": "84b226774340377e315cb96ea206184d773baf407c313a8f8f367c7c65a20c41"
+    },
+    {
+      "path": "adults/dietary-patterns/sources/2026-04-14-ketogenic-diet.md",
+      "sha256": "5e9ca6daccadb953ba9f708c78d24c359366f936b15b6419f13f91a85952950a"
+    },
+    {
+      "path": "adults/dietary-patterns/sources/2026-04-14-mediterranean-diet.md",
+      "sha256": "df972e99304706ba2f951ce2cbcf9a73864a1ea64fec2ac1a037f8db89cd9e73"
+    },
+    {
+      "path": "adults/dietary-patterns/sources/2026-04-14-plant-based-diets.md",
+      "sha256": "ce828570d2ad7fa1fbf5cc9fc0598dd0011aa8027337ad2fdc832db54fcbafb5"
+    },
+    {
+      "path": "adults/macronutrients/sources/2026-04-14-carbohydrates-glycemic-index.md",
+      "sha256": "7dad9b48ba57e0d95d1cf090cd336581bed24883f8634573482528b52f62154f"
+    },
+    {
+      "path": "adults/macronutrients/sources/2026-04-14-dietary-fats-guide.md",
+      "sha256": "9c7662012bf52cad61cf88c91b5c8b0f1252b70bec4d5a6d105ac580fbc24518"
+    },
+    {
+      "path": "adults/macronutrients/sources/2026-04-14-fiber-types-benefits.md",
+      "sha256": "135ff82064ce96376ea7fec2cf0eff3fce98a6e661b4174d558183733364ffa7"
+    },
+    {
+      "path": "adults/macronutrients/sources/2026-04-14-protein-requirements-sources.md",
+      "sha256": "526d63b0140c0af5ee8a59a9971a9d8782080ae593b75ed9d6f7996925101ceb"
+    },
+    {
+      "path": "adults/metabolic-nutrition/sources/2026-04-14-blood-sugar-management-diet.md",
+      "sha256": "3946abc260158a94728cd17b1ae3b274475353d23051cbc4c417956efc02317a"
+    },
+    {
+      "path": "adults/metabolic-nutrition/sources/2026-04-14-nutrition-for-heart-health.md",
+      "sha256": "66256869a524197fc2c31ab4c4b043d26ede915e23633dbfc871b5cdba38566c"
+    },
+    {
+      "path": "adults/micronutrients/sources/2026-04-14-b-vitamins-complex.md",
+      "sha256": "1a9a50c2904930f2d2617f475ba501d64fb56e36190cb981a682767d14d3cc39"
+    },
+    {
+      "path": "adults/micronutrients/sources/2026-04-14-iron-nutrition.md",
+      "sha256": "cd547e1f29f0268f7fea50ab63f7592b672aa09926d302ff77f12eda3bb5230b"
+    },
+    {
+      "path": "adults/micronutrients/sources/2026-04-14-magnesium-guide.md",
+      "sha256": "545a84056badb0aaa8229ffb58281bdf8bde71313d8a179f1258f6eedc622f5a"
+    },
+    {
+      "path": "adults/micronutrients/sources/2026-04-14-vitamin-d-comprehensive.md",
+      "sha256": "ca0e371d30f044814b8ef44fdcbf12694821c39020993eaf53d069138b33ac00"
+    },
+    {
+      "path": "adults/micronutrients/sources/2026-04-14-zinc-and-selenium.md",
+      "sha256": "3270f85f41f8d9fec6433ec2af65ffa548a4665e10b28abca39594cc547a2e95"
+    },
+    {
+      "path": "adults/weight-management/sources/2026-04-14-body-composition-nutrition.md",
+      "sha256": "3caa16a7f65e4a8330188c89f661d4ad2c8d5493b915faa5731e43e561ad92e0"
+    },
+    {
+      "path": "adults/weight-management/sources/2026-04-14-caloric-balance-fundamentals.md",
+      "sha256": "34841fc0a4d069fbeb6d9d089bac5f9f3f5b88a4bb8f47096746079b4f7feaee"
+    },
+    {
+      "path": "adults/weight-management/sources/2026-04-14-sustainable-weight-loss.md",
+      "sha256": "8627edf0b2f5fdc2e70e1c68bb1204b03897508e8726493d55f2e075ed7baf95"
+    }
+  ]
+}
